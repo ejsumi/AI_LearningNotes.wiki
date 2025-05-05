@@ -29,7 +29,7 @@ The context window is the maximum amount of text (measured in tokens) that an LL
 
 The context window essentially represents the "attention span" of the LLM - everything it can consider at once when generating its response.
 
-## Key Characteristics of Context Windows
+## Key Facts of Context Windows
 
 * Size Limitations: Measured in tokens - from thousands to hundreds of thousands depending on the model 
 * Memory Function: Acts as the model's "working memory" for the conversation
@@ -38,7 +38,7 @@ The context window essentially represents the "attention span" of the LLM - ever
 * Recency Bias: Models often pay more attention to information later in the context (closer to where they're generating)
 * Token Consumption: Both inputs and outputs count toward the token limit
 
-## Practical Aspects
+## Why it matters
 
 * Longer context windows allow for more comprehensive document analysis, complex reasoning chains, and extended conversations
 * When the context fills up, older information must be removed to make room for new content
