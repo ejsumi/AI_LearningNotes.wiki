@@ -31,16 +31,17 @@ The context window essentially represents the "attention span" of the LLM - ever
 
 ## Key Facts of Context Windows
 
-* Size Limitations: Measured in tokens - from thousands to hundreds of thousands depending on the model 
-* Memory Function: Acts as the model's "working memory" for the conversation
-* Information Retention: Everything within the window is accessible to the model for reasoning and response generation
-* Sequential Processing: The model processes the context from beginning to end, with each token informed by previous ones
-* Recency Bias: Models often pay more attention to information later in the context (closer to where they're generating)
-* Token Consumption: Both inputs and outputs count toward the token limit
+* Measured in tokens (from thousands to hundreds of thousands depending on the model)
+* Includes both input and output text
+* Acts as the model's "working memory" for the entire conversation
+* Processes information sequentially from beginning to end
+* Often exhibits recency bias (paying more attention to later content)
+* Varies significantly between models 
 
-## Why it matters
+## Why Context Window Matters
 
-* Longer context windows allow for more comprehensive document analysis, complex reasoning chains, and extended conversations
-* When the context fills up, older information must be removed to make room for new content
-* Strategic prompt design helps maximize effective use of the context window
-
+* Information Access: Determines how much text the model can analyze at once, enabling document processing, code review, or handling lengthy conversations
+* Reasoning Capacity: Larger windows allow for more complex multi-step reasoning by providing more space for detailed thinking
+* Cost Efficiency: Understanding context windows helps optimize token usage and reduce API costs
+* Performance Impact: Strategic context management improves response quality by ensuring relevant information remains accessible
+* Application Design: The context window size influences how applications must be built to effectively work with LLMs
