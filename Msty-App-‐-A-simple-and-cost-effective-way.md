@@ -1,12 +1,12 @@
  I've learned to appreciate tools that solve real problems without overcomplicating things. Recently, I discovered **Msty**, an AI interface that perfectly embodies this philosophy. What started as a search for cost-effective AI access turned into an exploration of how thoughtful design can democratize powerful language models.
 
-## The Subscription Dilemma: A Common IT Challenge
+## The Subscription Dilemma
 
 Like many professionals, I found myself in a familiar predicament with AI subscriptions. **Claude Pro** offers incredible capabilities, but my usage patterns didn't justify the continuous monthly commitment. Sound familiar? This is the classic enterprise software challenge – paying for peak capacity when you only need occasional access.
 
 Msty offers an elegant solution: **API key integration**. Instead of fixed monthly fees, I can connect my Claude API key directly to Msty and pay only for actual usage. It's consumption-based pricing done right – you get enterprise-grade AI capabilities with the flexibility of on-demand access.
 
-## Multi-Model Flexibility: The Developer's Dream
+## Multi-Model Flexibility
 
 What really caught my attention was Msty's support for multiple API providers. I can seamlessly switch between **Claude** and **OpenAI** APIs, or even run comparative analyses on the same prompt across different models. For anyone who's worked with various AI platforms, this flexibility is invaluable.
 
@@ -30,7 +30,7 @@ This question paper project exemplifies how general-purpose tools can solve spec
 
 From a technical perspective, it demonstrates the power of combining document processing, vector search, and language model capabilities in a unified interface. From a parental perspective, it created personalized study materials that actually helped my daughter prepare for her exams.
 
-## Technical Implementation: Surprisingly Straightforward
+## Technical Implementation: Simple & Straightforward
 
 The beauty of Msty lies in its simplicity. Setting up API keys is straightforward – no complex authentication flows or SDK integrations. The Knowledge Stack creation process is intuitive, with sensible defaults that work well out of the box. When using local models, it shows which models are best suited for the laptop I am using. 
 
