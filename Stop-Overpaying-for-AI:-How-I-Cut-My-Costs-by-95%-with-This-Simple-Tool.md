@@ -18,11 +18,9 @@ It's like having a Swiss Army knife for AI.
 
 This feature genuinely impressed me. You can upload your documents and use either local or remote AI models for embeddings. The settings are customizable, but the defaults work fine for most cases.
 
-I tested this for my kid's exam prep. After uploading previous years' question papers, I asked Claude (through Msty) to generate similar practice questions. The results were spot-on. The AI understood the format, difficulty level, and topics - creating new questions that looked authentic.
+I tested this for my kid's exam prep. After uploading previous years' question papers, I asked Claude (through Msty) to generate similar practice questions. The results were spot-on. The AI understood the format, difficulty level, and topics - creating new questions that matched the requirements.
 
 Setting up took minutes. Paste your API key, drag and drop your files, and done. They even recommend which local models will run smoothly on your specific hardware.
-
-After years of dealing with overly complex enterprise software, it's refreshing when something just works.
 
 **The Real Cost Savings**
 
